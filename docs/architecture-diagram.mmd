@@ -1,0 +1,17 @@
+flowchart LR
+    A[Client Portal - React] -->|REST| B[Middleware API - Express]
+    D[Driver App - Mock API] -->|REST| B
+    B --> E[Order Saga / Orchestrator]
+    E --> Q[Durable Queue]
+    Q --> W[Worker]
+    W --> C1[CMS Adapter SOAP/XML]
+    W --> C2[WMS Adapter TCP/IP]
+    W --> C3[ROS Adapter REST/JSON]
+    C1 --> S1[CMS Mock]
+    C2 --> S2[WMS Mock]
+    C3 --> S3[ROS Mock]
+    E --> P[(Persistent Store)]
+    E --> N[Event Bus]
+    N --> R[Socket.IO Realtime]
+    R --> A
+    R --> D

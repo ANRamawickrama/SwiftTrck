@@ -1,0 +1,172 @@
+* {
+  box-sizing: border-box;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(180deg, #eef4ff 0%, #f7f9fc 40%, #ffffff 100%);
+  color: #1e2a3a;
+}
+
+.container {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 28px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 18px;
+  margin-bottom: 16px;
+  border: 1px solid #e6ecf5;
+  box-shadow: 0 12px 35px rgba(18, 42, 76, 0.08);
+}
+
+.auth-page {
+  min-height: 100vh;
+  display: grid;
+  place-content: center;
+  gap: 16px;
+}
+
+.brand-card {
+  text-align: center;
+}
+
+.subtitle {
+  margin-top: 8px;
+  color: #64748b;
+}
+
+.auth-card {
+  min-width: 360px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+input,
+select,
+button {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #d2dae8;
+}
+
+button {
+  background: linear-gradient(90deg, #1f6fff 0%, #4a89ff 100%);
+  border: 0;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #5b6d87;
+}
+
+.session-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.role-pill {
+  background: #e7efff;
+  color: #2659c4;
+  padding: 4px 10px;
+  border-radius: 99px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.ghost-btn {
+  background: #eef2f7;
+  color: #2f4058;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.order-item,
+.event-item {
+  border-bottom: 1px solid #edf2f8;
+  padding: 12px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.order-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.badge {
+  border-radius: 999px;
+  padding: 3px 10px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.badge.pending {
+  background: #fff6db;
+  color: #8a6300;
+}
+
+.badge.success {
+  background: #e8f9ef;
+  color: #1d7a46;
+}
+
+.badge.danger {
+  background: #ffe9e9;
+  color: #b73434;
+}
+
+.badge.neutral {
+  background: #e9edf4;
+  color: #44556d;
+}
+
+.claim-btn {
+  width: fit-content;
+}
+
+.error {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.hint {
+  color: #64748b;
+  font-size: 13px;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
